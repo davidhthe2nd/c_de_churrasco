@@ -23,6 +23,8 @@ public class DialogueBox : MonoBehaviour
         panel.SetActive(false);
     }
     public void StartConversation(string id) {
+        //controlling the game state during the dialogues
+        GameState.Current = GameState.Mode.Dialogue;
         lines = textDatabase.GetConversation(id);
         if (lines == null) return;
         openedFrame = Time.frameCount;
@@ -42,6 +44,9 @@ public class DialogueBox : MonoBehaviour
     }
     void Close() {
         panel.SetActive(false);
+        //controlling the game state during the dialogues
+        GameState.Current = GameState.Mode.Exploring;
+        GameState.dialogueClosedFrame = Time.frameCount;
     }
 
     [ContextMenu("Test intro")]
