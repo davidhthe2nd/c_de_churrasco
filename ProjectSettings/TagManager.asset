@@ -59,6 +59,9 @@ TagManager:
   - name: Player
     uniqueID: 1147951701
     locked: 0
+  - name: TextBox
+    uniqueID: 3323731639
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
