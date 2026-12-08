@@ -9,6 +9,10 @@ public class PlayerController : MonoBehaviour
     Vector2 move;
     Rigidbody2D rb;
 
+    //Interacting with things
+    [SerializeField] float talkRadius = 1f;
+    [SerializeField] LayerMask interactableMask;
+
     private void Awake()
     {
         moveAction = InputSystem.actions.FindAction("GB/Move");
@@ -29,12 +33,25 @@ public class PlayerController : MonoBehaviour
             move = Vector2.zero;
             return;
         }
+        if (aAction.WasPressedThisFrame() && Time.frameCount != GameState.dialogueClosedFrame)
+            TryInteract();
         move = moveAction.ReadValue<Vector2>();
         transform.Translate(move * speed * Time.deltaTime);
+    }
+
+    //Allowing us to interact with NPCs, potentially letters later on
+    void TryInteract()
+    {
+        Collider2D hit = Physics2D.OverlapCircle(rb.position, talkRadius, interactableMask);
+        if (hit != null && hit.TryGetComponent(out IInteractable target))
+            target.Interact(transform);
     }
 
     private void FixedUpdate()
     {
         rb.linearVelocity = move * speed;
     }
+
+    //OnDrawGizmo to display the player's interaction radius
+    void OnDrawGizmosSelected() => Gizmos.DrawWireSphere(transform.position, talkRadius);
 }

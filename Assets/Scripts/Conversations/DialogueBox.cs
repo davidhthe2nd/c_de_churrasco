@@ -42,6 +42,7 @@ public class DialogueBox : MonoBehaviour
         GameState.Current = GameState.Mode.Dialogue;
         lines = textDatabase.GetConversation(id);
         if (lines == null) return;
+        index = 0;
         openedFrame = Time.frameCount;
         panel.SetActive(true);
         ShowLine();

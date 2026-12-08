@@ -5,8 +5,8 @@ intro_03	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed
 intro_04	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
 intro_05	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
 intro_06	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_01_001	Avoa	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_01_002	Neta	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_02_001	Feligres_01	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_02_002	Avoa	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_01_001	Avoa	Ai miña neniña.		
+scene_01_002	Neta	Ai miña avoa.		
+scene_02_001	Fregues_01	Ai, miña Maruxa. Ai, que teño algo moi escuro dentro. Eu creo que é cousa do diaño.		
+scene_03_001	Avoa	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
 test_01	David	Funciona?		
