@@ -4,4 +4,6 @@ using UnityEngine;
 public class CharacterData : ScriptableObject
 {
     public string id = string.Empty;
+    public AudioClip blip;
+    public float blipPitch = 1f;
 }

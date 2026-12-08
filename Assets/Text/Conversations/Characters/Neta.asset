@@ -13,3 +13,5 @@ MonoBehaviour:
   m_Name: Neta
   m_EditorClassIdentifier: Assembly-CSharp::CharacterData
   id: Neta
+  blip: {fileID: 8300000, guid: 5ada97d3d0d073e44b8f7cbd2dc9a88a, type: 3}
+  blipPitch: 1

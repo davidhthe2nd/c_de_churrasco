@@ -6,4 +6,5 @@ using UnityEngine;
 public class CharacterDatabase : ScriptableObject
 {
     public List<CharacterData> characters = new List<CharacterData>();
+    public CharacterData Get(string id) => characters.Find(c => c.id == id);
 }
