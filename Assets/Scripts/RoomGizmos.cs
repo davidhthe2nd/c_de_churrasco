@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class RoomGizmos : MonoBehaviour
 {
-    public Vector2Int roomSize = new Vector2Int(10, 9);
+    public Vector2Int roomSize = new Vector2Int(10, 8);
     public Vector2Int firstRoom = new Vector2Int(0, 0);   // bottom-left room to draw
-    public Vector2Int roomCount = new Vector2Int(6, 4);   // how many rooms across / up
+    public Vector2Int roomCount = new Vector2Int(10, 4);   // how many rooms across / up
 
     //Drawing a gizmos to tell me what the screen size is while I draw the tiles
     void OnDrawGizmos()

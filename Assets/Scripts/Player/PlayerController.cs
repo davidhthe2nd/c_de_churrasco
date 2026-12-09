@@ -13,6 +13,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float talkRadius = 1f;
     [SerializeField] LayerMask interactableMask;
 
+    //Sliding camera
+    [SerializeField] RoomCamera roomCamera;
+
     private void Awake()
     {
         moveAction = InputSystem.actions.FindAction("GB/Move");
@@ -49,6 +52,12 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        //Making the player move naturally with the sliding camera
+        if (roomCamera.IsSliding)
+        {
+            rb.linearVelocity = roomCamera.SlideDirection * 2f;
+            return;
+        }
         rb.linearVelocity = move * speed;
     }
 
