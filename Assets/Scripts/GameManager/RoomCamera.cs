@@ -32,7 +32,7 @@ public class RoomCamera : MonoBehaviour
 
     void LateUpdate()
     {
-        if (IsSliding) return;
+        if (IsSliding || GameState.Current != GameState.Mode.Exploring) return;
         Vector2Int room = RoomOf(playerFeet.bounds.center);
         if (room != currentRoom) StartCoroutine(Slide(room));
     }
