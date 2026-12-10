@@ -6,6 +6,7 @@ public static class GameState
         Exploring,
         Dialogue,
         Transition,
+        Darkness,
         Combat
     }
 
