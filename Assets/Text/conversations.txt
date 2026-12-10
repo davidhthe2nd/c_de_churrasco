@@ -1,12 +1,32 @@
 id	speaker	gl	es	en
-intro_01	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-intro_02	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-intro_03	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-intro_04	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-intro_05	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-intro_06	Narrador	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_01_001	Avoa	Ai miña neniña.		
-scene_01_002	Neta	Ai miña avoa.		
+intro_01	Narrador	Este documento é testemuña de feitos dun tempo pasado.		
+intro_02	Narrador	Hai moitos anos, houbo nunha vila da Galiza unha rapaza chamada Catarina.		
+intro_03	Narrador	Nada en extraordinarias circunstancias, a súa vida estivo rodeada de misterio.		
+intro_04	Narrador	A súa avoa practicara artes escuras e tivo problemas coas autoridades relixiosas.		
+intro_05	Narrador	Catarina aprendeu moito da avoa, pero sempre soubo que habían cousas agochadas nos ollos da vella.		
+intro_06	Narrador	Igual ca ti, ela tamén tentou descubrir os segredos da súa avoa...		
+scene_01_001	Fregues_02	Pobre Elvira, canto sufriu. Pero como te quería.		
+scene_01_002	Fregues_02	Tanto coma quería a Satanás.		
+repeat_01_001	Fregues_02	Non sigas o seu camiño...		
+scene_03_001	Fregues_03	Filliña, Elvira sabía moito. A xente fala, pero todos ían vela cando tiñan un problema.		
+scene_03_002	Fregues_03	Pero ela era a que tiña problemas.		
+repeat_03_001	Fregues_03	Queres acabar coma ela?		
 scene_02_001	Fregues_01	Ai, miña Maruxa. Ai, que teño algo moi escuro dentro. Eu creo que é cousa do diaño.		
-scene_03_001	Avoa	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-test_01	David	Funciona?		
+scene_02_002	Fregues_01	A túa avoa fixo moito dano nesta vila... E ti es unha bruxa, coma ela.		
+repeat_02_001	Fregues_01	Non busques o que non deberías atopar...		
+scene_04_001	Fregues_04	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_04_002	Fregues_04	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+repeat_04_001	Fregues_04	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_05_001	Fregues_05	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_05_002	Fregues_05	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+repeat_05_001	Fregues_05	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_06_001	Fregues_06	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_06_002	Fregues_06	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+repeat_06_001	Fregues_06	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+random_01	Fregues_07	Sempre escoito coma voces pola igrexa, pero non vexo nada.		
+key_clue_scroll	Narrador	A escuridade máis profunda pode ser a luz máis intensa.		
+mansion_secreta_001	Narrador	Segredo 001.		
+mansion_secretb_001	Narrador	Segredo 002.		
+mansion_secretc_001	Narrador	Segredo 003.		
+ghost_01_001	Pantasma	Uuuuuuuuuuuh!		
+ghost_02_001	Pantasma	Toooodos pagaráaaaan.		

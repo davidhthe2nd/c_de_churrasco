@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System;
 
 public class DialogueBox : MonoBehaviour
 {
@@ -25,6 +26,8 @@ public class DialogueBox : MonoBehaviour
     [SerializeField] int blipEvery = 2;
     CharacterData currentSpeaker;
 
+    //darkness conversation event
+    Action onClosed;
 
     InputAction aAction;
     List<DialogueLine> lines;
@@ -37,9 +40,10 @@ public class DialogueBox : MonoBehaviour
         aAction = InputSystem.actions.FindAction("GB/A");
         panel.SetActive(false);
     }
-    public void StartConversation(string id) {
+    public void StartConversation(string id, Action onClosed = null) {
         //controlling the game state during the dialogues
         GameState.Current = GameState.Mode.Dialogue;
+        this.onClosed = onClosed;
         lines = textDatabase.GetConversation(id);
         if (lines == null) return;
         index = 0;
@@ -85,6 +89,9 @@ public class DialogueBox : MonoBehaviour
         GameState.Current = GameState.Mode.Exploring;
         GameState.dialogueClosedFrame = Time.frameCount;
         if (typingRoutine != null) StopCoroutine(typingRoutine);
+        var callback = onClosed;
+        onClosed = null;
+        callback?.Invoke();
     }
 
     IEnumerator TypeLine()

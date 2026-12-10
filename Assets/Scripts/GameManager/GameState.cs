@@ -5,7 +5,8 @@ public static class GameState
     public enum Mode { 
         Exploring,
         Dialogue,
-        Transition
+        Transition,
+        Combat
     }
 
     public static Mode Current;
