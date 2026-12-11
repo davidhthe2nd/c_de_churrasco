@@ -12,6 +12,7 @@ public class AudioDirector : MonoBehaviour
     [SerializeField] AudioClip darkTrack;          // can stay empty if you don't make one
     [SerializeField] AudioClip combatTrack;
     [SerializeField] int darkThreshold = 4;
+    [SerializeField] int finalThreshold = 7;
     [SerializeField] PlayerHealth playerHealth;
 
     AudioClip overrideTrack;
@@ -25,7 +26,8 @@ public class AudioDirector : MonoBehaviour
         if (overrideTrack != null) return overrideTrack;
         if (GameState.Current == GameState.Mode.Combat) return combatTrack;
         if (GameState.Current != GameState.Mode.Exploring) return musicSource.clip; // keep current
-        if (darkTrack != null && playerHealth.Darkness >= darkThreshold) return darkTrack; // ← your darkness value
+        if (darkTrack != null && playerHealth.Darkness >= darkThreshold && playerHealth.Darkness < finalThreshold) return darkTrack; // ← your darkness value
+        if (playerHealth.Darkness >= finalThreshold) return exploringTrack; // ← your darkness value
         return exploringTrack;
     }
 

@@ -9,6 +9,8 @@ public class Door : MonoBehaviour
     RoomCamera roomCamera;
     ScreenFader fader;
 
+    [SerializeField] AudioClip traverseDoor;
+
     void Awake()
     {
         roomCamera = FindFirstObjectByType<RoomCamera>();
@@ -27,6 +29,7 @@ public class Door : MonoBehaviour
     {
         // player stops, input ignored
         GameState.Current = GameState.Mode.Transition;
+        AudioDirector.Instance.PlaySfx(traverseDoor);
         yield return fader.FadeOut();
 
         // move the physics body...

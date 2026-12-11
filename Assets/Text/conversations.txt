@@ -14,19 +14,30 @@ repeat_03_001	Fregues_03	Queres acabar coma ela?
 scene_02_001	Fregues_01	Ai, miña Maruxa. Ai, que teño algo moi escuro dentro. Eu creo que é cousa do diaño.		
 scene_02_002	Fregues_01	A túa avoa fixo moito dano nesta vila... E ti es unha bruxa, coma ela.		
 repeat_02_001	Fregues_01	Non busques o que non deberías atopar...		
-scene_04_001	Fregues_04	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_04_001	Fregues_04	Cultor monte		
 scene_04_002	Fregues_04	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
 repeat_04_001	Fregues_04	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_05_001	Fregues_05	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_05_001	Fregues_05	Pantasma cultor mansión		
 scene_05_002	Fregues_05	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
 repeat_05_001	Fregues_05	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
-scene_06_001	Fregues_06	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+scene_06_001	Fregues_06	Padre segredo		
 scene_06_002	Fregues_06	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
 repeat_06_001	Fregues_06	Ñorem ipsum dólor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.		
+clue_05_001	Fregues_06	Se o que buscas son segredos da túa avoa, o seu lugar non era unha igrexa.		
+clue_05_002	Fregues_06	As bestas coma ela preferían pasar tempo no monte.		
+clue_06_001	Fregues_06	A ver se derruban esa mansión dunha vez, de ahí só poden saír desgrazas.		
 random_01_001	Fregues_07	Sempre escoito coma voces pola igrexa, pero non vexo nada.		
-key_clue_scroll	Narrador	A escuridade máis profunda pode ser a luz máis intensa.		
+key_clue_scroll	Narrador	Ás veces a escuridade pode ser a luz máis intensa.		
 mansion_secreta_001	Narrador	Segredo 001.		
 mansion_secretb_001	Narrador	Segredo 002.		
 mansion_secretc_001	Narrador	Segredo 003.		
 ghost_01_001	Pantasma	Uuuuuuuuuuuh!		
 ghost_02_001	Pantasma	Toooodos pagaráaaaan.		
+snake_01_001	Serpe	Tssssssssss.		
+hulk_01_001	Monstro	Grrrr.		
+random_02_001	Fregues_07	O padre xa me advertira de todo isto...		
+random_03_001	Fregues_07	AAAAAAAAAAA.		
+grandma_01_001	Avoa	AAAAAAAAAAA.		
+repeat_10_001	Avoa	AAAAAAAAAAA.		
+grandma_02_001	Avoa	AAAAAAAAAAA.		
+repeat_11_001	Avoa	AAAAAAAAAAA.		
