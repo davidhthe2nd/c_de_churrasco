@@ -8,9 +8,12 @@ public class AudioDirector : MonoBehaviour
     [SerializeField] AudioSource sfxSource;
 
     [Header("Music")]
+    //main music
     [SerializeField] AudioClip exploringTrack;
-    [SerializeField] AudioClip darkTrack;          // can stay empty if you don't make one
-    [SerializeField] AudioClip combatTrack;
+    //music played with >= 4 darkness %% <7 darkness
+    [SerializeField] AudioClip darkTrack;
+    //dropped from the demo, maybe later
+    //[SerializeField] AudioClip combatTrack;
     [SerializeField] int darkThreshold = 4;
     [SerializeField] int finalThreshold = 7;
     [SerializeField] PlayerHealth playerHealth;
@@ -24,16 +27,18 @@ public class AudioDirector : MonoBehaviour
     AudioClip ChooseTrack()
     {
         if (overrideTrack != null) return overrideTrack;
-        if (GameState.Current == GameState.Mode.Combat) return combatTrack;
-        if (GameState.Current != GameState.Mode.Exploring) return musicSource.clip; // keep current
-        if (darkTrack != null && playerHealth.Darkness >= darkThreshold && playerHealth.Darkness < finalThreshold) return darkTrack; // ← your darkness value
-        if (playerHealth.Darkness >= finalThreshold) return exploringTrack; // ← your darkness value
+        //if (GameState.Current == GameState.Mode.Combat) return combatTrack;
+        if (GameState.Current != GameState.Mode.Exploring) return musicSource.clip;
+        //change of music with 4 darkness
+        if (darkTrack != null && playerHealth.Darkness >= darkThreshold && playerHealth.Darkness < finalThreshold) return darkTrack;
+        //back to normal track when finding the secret
+        if (playerHealth.Darkness >= finalThreshold) return exploringTrack;
         return exploringTrack;
     }
 
     void PlayMusic(AudioClip clip)
     {
-        if (clip == null || clip == musicSource.clip) return;  // already playing it
+        if (clip == null || clip == musicSource.clip) return;
         musicSource.clip = clip;
         musicSource.Play();
     }

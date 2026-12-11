@@ -7,7 +7,7 @@ public static class GameState
         Dialogue,
         Transition,
         Darkness,
-        Combat
+        Ending
     }
 
     public static Mode Current;

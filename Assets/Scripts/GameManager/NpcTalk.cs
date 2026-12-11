@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class NpcTalk : MonoBehaviour, IInteractable
 {
@@ -7,6 +8,8 @@ public class NpcTalk : MonoBehaviour, IInteractable
     [SerializeField] string repeatConversationId;
     //Does it award darkness upon first encounter?
     [SerializeField] int darknessOnFirstTalk = 0;
+    //Controls if something happens at the end of the conversation
+    [SerializeField] UnityEvent onConversationEnded;
 
     bool talkedBefore;
     PlayerHealth health;
@@ -22,10 +25,14 @@ public class NpcTalk : MonoBehaviour, IInteractable
             ? conversationId
             : repeatConversationId;
 
-        //checking if the character awards darkness at the start of the conversation then forking the 2 roads
+        DialogueBox.Instance.StartConversation(id, () => OnConversationClosed(first));
+    }
+
+    void OnConversationClosed(bool first)
+    {
         if (first && darknessOnFirstTalk > 0)
-            DialogueBox.Instance.StartConversation(id, () => health.AddDarkness(darknessOnFirstTalk));
-        else
-            DialogueBox.Instance.StartConversation(id);
+            health.AddDarkness(darknessOnFirstTalk);
+
+        onConversationEnded?.Invoke();
     }
 }

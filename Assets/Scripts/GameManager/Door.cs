@@ -10,6 +10,8 @@ public class Door : MonoBehaviour
     ScreenFader fader;
 
     [SerializeField] AudioClip traverseDoor;
+    [SerializeField] PlayerHealth player;
+
 
     void Awake()
     {
@@ -22,6 +24,7 @@ public class Door : MonoBehaviour
         Debug.Log($"Door hit by {other.name}, tag {other.tag}, mode {GameState.Current}");
         if (!other.CompareTag("Player")) return;
         if (GameState.Current != GameState.Mode.Exploring) return;
+        if (player.hasKey == false) return;
         StartCoroutine(GoThrough(other.attachedRigidbody));
     }
 

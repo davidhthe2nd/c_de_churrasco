@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class Visibility : MonoBehaviour
 {
-    [SerializeField] int minDarkness = 3;       // visible from this much darkness...
-    [SerializeField] int maxDarkness = 99;      // ...up to this much (lower it for things only the sane see)
+    [SerializeField] int minDarkness = 3;
+    [SerializeField] int maxDarkness = 99;
     [SerializeField] bool stayOnceShown = false;
 
     Renderer[] renderers;

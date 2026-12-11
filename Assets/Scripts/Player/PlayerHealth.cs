@@ -25,6 +25,9 @@ public class PlayerHealth : MonoBehaviour
     //Event for the darkness visual effect
     public event Action DarknessIncreased;
 
+    //Mansion door key
+    public bool hasKey = false;
+
     void Awake() => Hearts = maxHearts;
 
     public void AddDarkness(int amount)
