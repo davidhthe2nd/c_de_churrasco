@@ -1,7 +1,7 @@
 id	speaker	gl	es	en
 intro_01_001	Narrador	Este documento é testemuña de feitos dun tempo pasado.		
 intro_01_002	Narrador	Hai moitos anos, houbo nunha vila da Galiza unhas mulleres chamadas Elvira e Catarina.		
-intro_01_003	Narrador	Nada en extraordinarias circunstancias, a vida de Catarina estivo rodeada de misterio.		
+intro_01_003	Narrador	Nada en extrañas circunstancias, a vida de Catarina estivo rodeada de misterio.		
 intro_01_004	Narrador	A súa avoa practicara artes escuras e tivo problemas coas autoridades relixiosas.		
 intro_01_005	Narrador	Catarina aprendeu moito da avoa, pero sempre soubo que había cousas agochadas nos ollos da vella.		
 intro_01_006	Narrador	Igual ca ti, ela tamén tentou descubrir os segredos da súa avoa...		
@@ -12,7 +12,7 @@ scene_03_001	Fregues_03	Filliña, Elvira sabía moito. A xente fala, pero todos 
 scene_03_002	Fregues_03	Pero ela era a que tiña problemas.		
 repeat_03_001	Fregues_03	Queres acabar como ela?		
 scene_02_001	Fregues_01	Ai, miña filla. Ai, que teño algo moi escuro dentro. Eu creo que é cousa do diaño.		
-scene_02_002	Fregues_01	Elvira fixo moito dano nesta vila... E seguro que queres, ser una bruxa, coma ela.		
+scene_02_002	Fregues_01	Elvira fixo moito dano nesta vila... Acaso queres ser como ela?		
 repeat_02_001	Fregues_01	Non busques o que non deberías atopar...		
 scene_04_001	Fregues_04	Benvida, pequena. Somos amigos de Elvira, aínda que non puidemos protexela coma facía ela con nós.		
 scene_04_002	Fregues_04	Este é o noso refuxio, lonxe da igrexa e o pazo. Agora tamén é o teu.		
@@ -40,13 +40,18 @@ random_02_001	Fregues_07	O padre xa me advertira de todo isto... agora terei que
 random_03_001	Fregues_07	E ti de quen ves sendo?		
 grandma_01_001	Avoa	Como a primeira condena non tivo resultados, este santo tribunal vese na obriga de confinar o mal.		
 grandma_01_002	Avoa	Con ese obxectivo, o grande mestre múdase a esta vila coa misión de ocultar e conter esas forzas.		
-grandma_01_003	Avoa	Firmado - Grande Mestre		
-repeat_10_001	Avoa	Firmado - Grande Mestre		
+grandma_01_003	Avoa	Asinado - Grande Mestre		
+repeat_10_001	Avoa	Asinado - Grande Mestre		
 grandma_02_001	Avoa	Ai, ti non es Catarina. Pensaba que sería ela quen me atopase aquí... Pero levas o meu sangue.		
 grandma_02_002	Avoa	Que viñeches facer a esta aldea maldita? Viñeches para liberarme?		
-grandma_02_003	Avoa	Coa túa axuda e estando libre poderei axudar á xente que está aquí atrapada por derradeira vez.		
+grandma_02_003	Avoa	Coa túa axuda e estando libre poderemos axudar ás animas que están aquí atrapadas... e vingarnos daqueles que nos fixeron mal.		
 grandma_02_004	Avoa	Estás lista?		
 repeat_11_001	Avoa	Que viñeches facer a esta aldea maldita?		
 locked_01_001	Fregues_07	Preciso unha chave.		
 random_04_001	Fregues_07	Teño os osos destrozados de tanto subir e baixar os andares do pazo...		
 random_05_001	Fregues_07	Que sería daquel arquitecto xaponés? Hidetaka? Botárano do pazo porque pasaba o tempo facendo falsos muros.		
+random_06_001	Fregues_07	O que fixo aquí ese padre non tivo nome...		
+random_07_001	Fregues_07	Lembro a igrexa vella, pero non lembro que fixeran con ela...		
+random_08_001	Fregues_07	Había tempo que ninguén viña saudarme. Desde que o padre marchara ao bosque do sur.		
+random_09_001	Fregues_07	A Opinión de Merlo. Desaparición misteriosa de moita poboación da aldea. A Igrexa bota as culpas a Elvira, bruxa e curandeira local.		
+random_10_001	Fregues_07	Disque antes había unha mansión camiño do bosque...		
