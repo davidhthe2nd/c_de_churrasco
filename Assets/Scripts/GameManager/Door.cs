@@ -12,6 +12,10 @@ public class Door : MonoBehaviour
     [SerializeField] AudioClip traverseDoor;
     [SerializeField] PlayerHealth player;
 
+    [Header("Locked door")]
+    [SerializeField] bool requiresKey;
+    [SerializeField] string lockedConversationId;
+    [SerializeField] AudioClip lockedSound;
 
     void Awake()
     {
@@ -24,7 +28,18 @@ public class Door : MonoBehaviour
         Debug.Log($"Door hit by {other.name}, tag {other.tag}, mode {GameState.Current}");
         if (!other.CompareTag("Player")) return;
         if (GameState.Current != GameState.Mode.Exploring) return;
-        if (player.hasKey == false) return;
+        if (requiresKey)
+        {
+            var health = other.attachedRigidbody.GetComponent<PlayerHealth>();
+            if (!health.hasKey)
+            {
+                AudioDirector.Instance.PlaySfx(lockedSound);
+                if (!string.IsNullOrEmpty(lockedConversationId))
+                    DialogueBox.Instance.StartConversation(lockedConversationId);
+                //prevent the player from going in without the key
+                return;
+            }
+        }
         StartCoroutine(GoThrough(other.attachedRigidbody));
     }
 

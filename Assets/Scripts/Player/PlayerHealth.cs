@@ -26,7 +26,7 @@ public class PlayerHealth : MonoBehaviour
     public event Action DarknessIncreased;
 
     //Mansion door key
-    public bool hasKey = false;
+    [SerializeField] public bool hasKey = false;
 
     void Awake() => Hearts = maxHearts;
 

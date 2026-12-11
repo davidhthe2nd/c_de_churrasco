@@ -33,11 +33,13 @@ mansion_secretb_001	Narrador	Segredo 002.
 mansion_secretc_001	Narrador	Segredo 003.		
 ghost_01_001	Pantasma	Uuuuuuuuuuuh!		
 ghost_02_001	Pantasma	Toooodos pagaráaaaan.		
-snake_01_001	Serpe	Tssssssssss.		
-hulk_01_001	Monstro	Grrrr.		
+snake_01_001	Fregues_07	Tssssssssss.		
+hulk_01_001	Fregues_07	Grrrr.		
 random_02_001	Fregues_07	O padre xa me advertira de todo isto...		
 random_03_001	Fregues_07	AAAAAAAAAAA.		
 grandma_01_001	Avoa	AAAAAAAAAAA.		
 repeat_10_001	Avoa	AAAAAAAAAAA.		
-grandma_02_001	Avoa	AAAAAAAAAAA.		
+grandma_02_001	Avoa	Catarina...		
+grandma_02_002	Avoa	Catarina...		
 repeat_11_001	Avoa	AAAAAAAAAAA.		
+locked_01_001	Fregues_07	Preciso unha chave.		
