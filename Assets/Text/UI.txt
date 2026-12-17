@@ -1,2 +1,4 @@
-id	gl	es	en
-test_01	funciona?		
+id	gl	es	en	fr
+start_button	Comezar	Empezar	Start	Commencer
+language_name	Galego	Español	English	Français
+exit_button	Saír	Salir	Exit	Fermer

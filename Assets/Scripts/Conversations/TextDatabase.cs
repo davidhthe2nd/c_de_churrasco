@@ -10,8 +10,17 @@ public class TextDatabase : MonoBehaviour
     [SerializeField] string language = "gl";
     Dictionary<string, List<DialogueLine>> conversations = new();
     Dictionary<string, string> uiTexts = new();
+
+    //handling languages
+    public static TextDatabase Instance { get; private set; }
+    static readonly string[] Languages = { "gl", "es", "en", "fr" };
+    public event System.Action LanguageChanged;
+    const string LanguageKey = "language";
+
     void Awake()
     {
+        Instance = this;
+        language = PlayerPrefs.GetString("language", "gl");
         LoadConversations();
         LoadUi();
         foreach (var line in GetConversation("scene_01"))
@@ -59,6 +68,8 @@ public class TextDatabase : MonoBehaviour
             if (string.IsNullOrWhiteSpace(row)) continue;
             string[] cols = row.Split('\t');
             string chosenText = cols[glCol];
+            if (langCol >= 0 && langCol < cols.Length && cols[langCol] != "")
+                chosenText = cols[langCol];
             uiTexts[cols[0]] = chosenText;
         }
     }
@@ -78,5 +89,33 @@ public class TextDatabase : MonoBehaviour
         //to help detect missing keys in case it's needed
         return key;
     }
+
+    public void SetLanguage(string code)
+    {
+        if (System.Array.IndexOf(Languages, code) < 0)
+        {
+            Debug.LogWarning($"Unknown language: {code}");
+            return;
+        }
+
+        language = code;
+        PlayerPrefs.SetString(LanguageKey, code);
+        PlayerPrefs.Save();
+
+        conversations.Clear();
+        uiTexts.Clear();
+        LoadConversations();
+        LoadUi();
+
+        LanguageChanged?.Invoke();
+    }
+
+    public void CycleLanguage()
+    {
+        Debug.Log($"Cycle called on {name}, same as Instance: {this == Instance}", this);
+        int current = System.Array.IndexOf(Languages, language);
+        int next = (current + 1) % Languages.Length;
+        SetLanguage(Languages[next]);
+    }
+
 }
-    

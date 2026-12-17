@@ -1,57 +1,57 @@
-id	speaker	gl	es	en
-intro_01_001	Narrador	Este documento é testemuña de feitos dun tempo pasado.		
-intro_01_002	Narrador	Hai moitos anos, houbo nunha vila da Galiza unhas mulleres chamadas Elvira e Catarina.		
-intro_01_003	Narrador	Nada entre forzas extrañas, a vida de Catarina estivo rodeada de misterio.		
-intro_01_004	Narrador	A súa avoa practicara artes escuras e tivo problemas coas autoridades relixiosas.		
-intro_01_005	Narrador	Catarina aprendeu moito da avoa, pero sempre soubo que había cousas agochadas nos ollos da vella.		
-intro_01_006	Narrador	Igual ca ti agora, ela tamén tentou descubrir os segredos do seu sangue...		
-scene_01_001	Fregues_02	Pobre Elvira, canto sufriu. Pero como quería a Catarina.		
-scene_01_002	Fregues_02	Tanto como quería a Satanás.		
-repeat_01_001	Fregues_02	Non sigas o seu camiño...		
-scene_03_001	Fregues_03	Filliña, Elvira sabía moito. A xente fala, pero todos ían vela cando tiñan un problema.		
-scene_03_002	Fregues_03	Pero ela era a que tiña problemas.		
-repeat_03_001	Fregues_03	Queres acabar como ela?		
-scene_02_001	Fregues_01	Ai, miña filla. Ai, que teño algo moi escuro dentro. Eu creo que é cousa do diaño.		
-scene_02_002	Fregues_01	Elvira fixo moito dano nesta vila... Acaso queres ser como ela?		
-repeat_02_001	Fregues_01	Non busques o que non deberías atopar...		
-scene_04_001	Fregues_04	Benvida, pequena. Somos amigos de Elvira, aínda que non puidemos protexela coma facía ela con nós.		
-scene_04_002	Fregues_04	Este é o noso refuxio, lonxe da igrexa e o pazo. Agora tamén é o teu.		
-repeat_04_001	Fregues_04	Nesta aldea hai tantos segredos...		
-scene_05_001	Fregues_05	Elvira? Tanto tempo sen escoitar ese nome...		
-scene_05_002	Fregues_05	Morrín aquí, non sei como. Non me queda moita memoria, pero todo semella diferente.		
-repeat_05_001	Fregues_05	Que friaxe vai con este vento que corre sempre por aquí...		
-scene_06_001	Fregues_06	Como podes verme? Non aprendiches nada da herexía de Elvira?		
-scene_06_002	Fregues_06	Remexendo no pasado só conseguirás acabar coma ela. Eu xa tiven que facer o sacrificio de absorber tanta escuridade para protexer a todos.		
-repeat_06_001	Fregues_06	As respostas que procuras non serán o que ti agardas...		
-clue_05_001	Fregues_06	Se o que buscas son segredos da túa familia, o seu lugar non estaba unha igrexa.		
-clue_05_002	Fregues_06	Ela sempre preferiu estar rodeada de bestas.		
-clue_06_001	Fregues_06	A ver se derruban esa mansión dunha vez, de aí só poden saír desgrazas.		
-random_01_001	Fregues_07	Sempre escoito coma voces pola igrexa, pero non vexo nada.		
-key_clue_scroll	Narrador	Ás veces a escuridade pode ser a luz máis intensa.		
-mansion_secreta_001	Narrador	Try finger, but hole.		
-mansion_secretb_001	Narrador	Don't give up, skeleton.		
-mansion_secretc_001	Narrador	Dog.		
-ghost_01_001	Pantasma	Uuuuuuuuuuuh!		
-ghost_01_002	Pantasma	Perdoa filliña, que teño a gorxa fina con tanta humidade.		
-ghost_02_001	Pantasma	Toooodos pagaráaaaan.		
-snake_01_001	Fregues_07	Ssssssssssaúdosssssssssss.		
-hulk_01_001	Fregues_07	Grrrr.		
-random_02_001	Fregues_07	O padre xa me advertira de todo isto... agora terei que vagar polos meus pecados.		
-random_03_001	Fregues_07	E ti de quen ves sendo?		
-grandma_01_001	Avoa	Como a primeira condena non tivo resultados, este santo tribunal vese na obriga de confinar o mal.		
-grandma_01_002	Avoa	Con ese obxectivo, o grande mestre múdase a esta vila coa misión de ocultar e conter esas forzas.		
-grandma_01_003	Avoa	Asinado - Grande Mestre		
-repeat_10_001	Avoa	Asinado - Grande Mestre		
-grandma_02_001	Avoa	Ai, ti non es Catarina. Pensaba que sería ela quen me atopase aquí... Pero levas o meu sangue.		
-grandma_02_002	Avoa	Que viñeches facer a esta aldea maldita? Viñeches para liberarme?		
-grandma_02_003	Avoa	Coa túa axuda e estando libre poderemos axudar ás animas que están aquí atrapadas... e vingarnos daqueles que nos fixeron mal.		
-grandma_02_004	Avoa	Estás lista?		
-repeat_11_001	Avoa	Que viñeches facer a esta aldea maldita?		
-locked_01_001	Fregues_07	Preciso unha chave.		
-random_04_001	Fregues_07	Teño os osos destrozados de tanto subir e baixar os andares do pazo...		
-random_05_001	Fregues_07	Que sería daquel arquitecto xaponés? Hidetaka? Botárano do pazo porque pasaba o tempo facendo falsos muros.		
-random_06_001	Fregues_07	O que fixo aquí ese padre non tivo nome...		
-random_07_001	Fregues_07	Lembro a igrexa vella, pero non lembro que fixeran con ela...		
-random_08_001	Fregues_07	Había tempo que ninguén viña saudarme. Desde que o padre marchara ao bosque do sur.		
-random_09_001	Fregues_07	A Opinión de Merlo. Desaparición misteriosa de moita poboación da aldea. A Igrexa bota as culpas a Elvira, bruxa e curandeira local.		
-random_10_001	Fregues_07	Disque antes había unha mansión camiño do bosque...		
+id	speaker	gl	es	en	fr
+intro_01_001	Narrador	Este documento é testemuña de feitos dun tempo pasado.	Este documento es testimonio de hechos de un tiempo pasado.	This document bears witness to events from times past.	Ce document témoigne de faits d'un temps révolu.
+intro_01_002	Narrador	Hai moitos anos, houbo nunha vila da Galiza unhas mulleres chamadas Elvira e Catarina.	Hace muchos años, hubo en un pueblo de Galicia unas mujeres llamadas Elvira y Catarina.	Many years ago, in a town in Galicia, there lived two women named Elvira and Catarina.	Il y a bien des années, dans un village de Galice, vivaient deux femmes nommées Elvira et Catarina.
+intro_01_003	Narrador	Nada entre forzas extrañas, a vida de Catarina estivo rodeada de misterio.	Nacida entre fuerzas extrañas, la vida de Catarina estuvo rodeada de misterio.	Born among strange forces, Catarina lived a life shrouded in mystery.	Née parmi des forces étranges, Catarina a vécu une vie entourée de mystère.
+intro_01_004	Narrador	A súa avoa practicara artes escuras e tivo problemas coas autoridades relixiosas.	Su abuela había practicado artes oscuras y tuvo problemas con las autoridades religiosas.	Her grandmother had practised the dark arts and fallen foul of the religious authorities.	Sa grand-mère avait pratiqué les arts obscurs et eu des démêlés avec les autorités religieuses.
+intro_01_005	Narrador	Catarina aprendeu moito da avoa, pero sempre soubo que había cousas agochadas nos ollos da vella.	Catarina aprendió mucho de su abuela, pero siempre supo que había cosas ocultas en los ojos de la anciana.	Catarina learned a great deal from her grandmother, but she always knew the old woman's eyes were hiding things.	Catarina a beaucoup appris de sa grand-mère, mais elle a toujours su que les yeux de la vieille femme cachaient des choses.
+intro_01_006	Narrador	Igual ca ti agora, ela tamén tentou descubrir os segredos do seu sangue...	Igual que tú ahora, ella también intentó descubrir los secretos de su sangre...	Just like you now, she too tried to uncover the secrets of her blood...	Tout comme toi aujourd'hui, elle a elle aussi tenté de percer les secrets de son sang...
+scene_01_001	Fregues_02	Pobre Elvira, canto sufriu. Pero como quería a Catarina.	Pobre Elvira, cuánto sufrió. Pero cómo quería a Catarina.	Poor Elvira, how she suffered. But how she loved Catarina.	Pauvre Elvira, comme elle a souffert. Mais comme elle aimait Catarina.
+scene_01_002	Fregues_02	Tanto como quería a Satanás.	Tanto como quería a Satanás.	As much as she loved Satan.	Autant qu'elle aimait Satan.
+repeat_01_001	Fregues_02	Non sigas o seu camiño...	No sigas su camino...	Don't follow in her footsteps...	Ne suis pas ses traces...
+scene_03_001	Fregues_03	Filliña, Elvira sabía moito. A xente fala, pero todos ían vela cando tiñan un problema.	Hijita, Elvira sabía mucho. La gente habla, pero todos iban a verla cuando tenían un problema.	Child, Elvira knew a lot. People talk, but everyone went to see her when they had a problem.	Ma petite, Elvira savait beaucoup de choses. Les gens parlent, mais tous allaient la voir quand ils avaient un problème.
+scene_03_002	Fregues_03	Pero ela era a que tiña problemas.	Pero la que tenía problemas era ella.	But she was the one with the problems.	Mais c'est elle qui avait des problèmes.
+repeat_03_001	Fregues_03	Queres acabar como ela?	¿Quieres acabar como ella?	Do you want to end up like her?	Tu veux finir comme elle ?
+scene_02_001	Fregues_01	Ai, miña filla. Ai, que teño algo moi escuro dentro. Eu creo que é cousa do diaño.	Ay, hija mía. Ay, que tengo algo muy oscuro dentro. Yo creo que es cosa del diablo.	Oh, my girl. Oh, there's something very dark inside me. I think it's the devil's doing.	Ah, ma fille. Ah, j'ai quelque chose de très sombre en moi. Je crois que c'est un coup du diable.
+scene_02_002	Fregues_01	Elvira fixo moito dano nesta vila... Acaso queres ser como ela?	Elvira hizo mucho daño en este pueblo... ¿Acaso quieres ser como ella?	Elvira did a lot of harm in this town... Do you really want to be like her?	Elvira a fait beaucoup de mal dans ce village... Tu veux donc lui ressembler ?
+repeat_02_001	Fregues_01	Non busques o que non deberías atopar...	No busques lo que no deberías encontrar...	Don't go looking for what you shouldn't find...	Ne cherche pas ce que tu ne devrais pas trouver...
+scene_04_001	Fregues_04	Benvida, pequena. Somos amigos de Elvira, aínda que non puidemos protexela coma facía ela con nós.	Bienvenida, pequeña. Somos amigos de Elvira, aunque no pudimos protegerla como hacía ella con nosotros.	Welcome, little one. We're friends of Elvira's, though we couldn't protect her the way she protected us.	Bienvenue, petite. Nous sommes des amis d'Elvira, même si nous n'avons pas pu la protéger comme elle nous protégeait.
+scene_04_002	Fregues_04	Este é o noso refuxio, lonxe da igrexa e o pazo. Agora tamén é o teu.	Este es nuestro refugio, lejos de la iglesia y del pazo. Ahora también es el tuyo.	This is our refuge, far from the church and the manor. Now it's yours too.	Voici notre refuge, loin de l'église et du manoir. Maintenant, c'est aussi le tien.
+repeat_04_001	Fregues_04	Nesta aldea hai tantos segredos...	En esta aldea hay tantos secretos...	This village holds so many secrets...	Ce village cache tant de secrets...
+scene_05_001	Fregues_05	Elvira? Tanto tempo sen escoitar ese nome...	¿Elvira? Cuánto tiempo sin oír ese nombre...	Elvira? It's been so long since I heard that name...	Elvira ? Ça fait si longtemps que je n'ai pas entendu ce nom...
+scene_05_002	Fregues_05	Morrín aquí, non sei como. Non me queda moita memoria, pero todo semella diferente.	Morí aquí, no sé cómo. No me queda mucha memoria, pero todo parece diferente.	I died here, I don't know how. I don't remember much, but everything seems different.	J'ai trouvé la mort ici, je ne sais pas comment. Il ne me reste pas beaucoup de souvenirs, mais tout semble différent.
+repeat_05_001	Fregues_05	Que friaxe vai con este vento que corre sempre por aquí...	Qué frío hace con este viento que siempre sopla por aquí...	It's so cold with this wind that always blows around here...	Quel froid, avec ce vent qui souffle toujours par ici...
+scene_06_001	Fregues_06	Como podes verme? Non aprendiches nada da herexía de Elvira?	¿Cómo puedes verme? ¿No aprendiste nada de la herejía de Elvira?	How can you see me? Did you learn nothing from Elvira's heresy?	Comment peux-tu me voir ? Tu n'as rien appris de l'hérésie d'Elvira ?
+scene_06_002	Fregues_06	Remexendo no pasado só conseguirás acabar coma ela. Eu xa tiven que facer o sacrificio de absorber tanta escuridade para protexer a todos.	Removiendo el pasado solo conseguirás acabar como ella. Yo ya tuve que sacrificarme absorbiendo tanta oscuridad para proteger a todos.	Digging up the past will only make you end up like her. I already had to sacrifice myself, absorbing all that darkness to protect everyone.	À remuer le passé, tu finiras comme elle. J'ai déjà dû me sacrifier en absorbant toute cette obscurité pour protéger tout le monde.
+repeat_06_001	Fregues_06	As respostas que procuras non serán o que ti agardas...	Las respuestas que buscas no serán lo que esperas...	The answers you seek won't be what you expect...	Les réponses que tu cherches ne seront pas celles que tu attends...
+clue_05_001	Fregues_06	Se o que buscas son segredos da túa familia, o seu lugar non estaba unha igrexa.	Si lo que buscas son secretos de tu familia, su lugar no estaba en una iglesia.	If it's your family's secrets you're after, her place was never a church.	Si ce sont les secrets de ta famille que tu cherches, sa place n'était pas à l'église.
+clue_05_002	Fregues_06	Ela sempre preferiu estar rodeada de bestas.	Ella siempre prefirió estar rodeada de bestias.	She always preferred the company of beasts.	Elle a toujours préféré être entourée de bêtes.
+clue_06_001	Fregues_06	A ver se derruban esa mansión dunha vez, de aí só poden saír desgrazas.	A ver si derriban esa mansión de una vez, de ahí solo pueden salir desgracias.	I hope they tear that mansion down once and for all. Nothing but misfortune can come out of it.	Pourvu qu'ils rasent cette demeure une bonne fois pour toutes, il ne peut en sortir que des malheurs.
+random_01_001	Fregues_07	Sempre escoito coma voces pola igrexa, pero non vexo nada.	Siempre oigo como voces por la iglesia, pero no veo nada.	I always hear something like voices around the church, but I never see anything.	J'entends toujours comme des voix autour de l'église, mais je ne vois rien.
+key_clue_scroll	Narrador	Ás veces a escuridade pode ser a luz máis intensa.	A veces la oscuridad puede ser la luz más intensa.	Sometimes darkness can be the brightest light.	Parfois, l'obscurité peut être la lumière la plus intense.
+mansion_secreta_001	Narrador	Try finger, but hole.	Try finger, but hole.	Try finger, but hole.	Try finger, but hole.
+mansion_secretb_001	Narrador	Don't give up, skeleton.	Don't give up, skeleton.	Don't give up, skeleton.	Don't give up, skeleton.
+mansion_secretc_001	Narrador	Dog.	Dog.	Dog.	Dog.
+ghost_01_001	Pantasma	Uuuuuuuuuuuh!	¡Uuuuuuuuuuuh!	Oooooooooooooh!	Houuuuuuuuuuh !
+ghost_01_002	Pantasma	Perdoa filliña, que teño a gorxa fina con tanta humidade.	Perdona, hijita, que tengo la garganta delicada con tanta humedad.	Sorry, dearie, my throat's delicate with all this damp.	Pardon, ma petite, j'ai la gorge fragile avec toute cette humidité.
+ghost_02_001	Pantasma	Toooodos pagaráaaaan.	Toooodos pagaráaaaan.	Eeeeveryone will paaaaay.	Toooous paieroooont.
+snake_01_001	Fregues_07	Ssssssssssaúdosssssssssss.	Sssssssssssaludossssssssss.	Ssssssssssalutationsssssssss.	Ssssssssssalutationsssssssss.
+hulk_01_001	Fregues_07	Grrrr.	Grrrr.	Grrrr.	Grrrr.
+random_02_001	Fregues_07	O padre xa me advertira de todo isto... agora terei que vagar polos meus pecados.	El cura ya me había advertido de todo esto... ahora tendré que vagar por mis pecados.	The priest warned me about all this... now I'll have to wander for my sins.	Le curé m'avait mis en garde contre tout ça... maintenant, je vais devoir errer pour mes péchés.
+random_03_001	Fregues_07	E ti de quen ves sendo?	¿Y tú de quién eres?	And whose kin might you be?	Et toi, tu es de quelle famille ?
+grandma_01_001	Avoa	Como a primeira condena non tivo resultados, este santo tribunal vese na obriga de confinar o mal.	Como la primera condena no tuvo resultados, este santo tribunal se ve en la obligación de confinar el mal.	As the first sentence had no effect, this Holy Tribunal finds itself obliged to confine the evil.	La première condamnation étant restée sans effet, ce saint tribunal se voit dans l'obligation de confiner le mal.
+grandma_01_002	Avoa	Con ese obxectivo, o grande mestre múdase a esta vila coa misión de ocultar e conter esas forzas.	Con ese objetivo, el gran maestre se traslada a este pueblo con la misión de ocultar y contener esas fuerzas.	To that end, the grand master is moving to this town, tasked with hiding and containing these forces.	À cette fin, le grand maître s'installe dans ce village avec pour mission de cacher et de contenir ces forces.
+grandma_01_003	Avoa	Asinado - Grande Mestre	Firmado - Gran Maestre	Signed - Grand Master	Signé - Grand Maître
+repeat_10_001	Avoa	Asinado - Grande Mestre	Firmado - Gran Maestre	Signed - Grand Master	Signé - Grand Maître
+grandma_02_001	Avoa	Ai, ti non es Catarina. Pensaba que sería ela quen me atopase aquí... Pero levas o meu sangue.	Ay, tú no eres Catarina. Pensaba que sería ella quien me encontrara aquí... Pero llevas mi sangre.	Oh, you're not Catarina. I thought she'd be the one to find me here... But you carry my blood.	Ah, tu n'es pas Catarina. Je pensais que ce serait elle qui me trouverait ici... Mais tu portes mon sang.
+grandma_02_002	Avoa	Que viñeches facer a esta aldea maldita? Viñeches para liberarme?	¿Qué has venido a hacer a esta aldea maldita? ¿Has venido a liberarme?	What brings you to this cursed village? Have you come to free me?	Qu'es-tu venue faire dans ce village maudit ? Es-tu venue me libérer ?
+grandma_02_003	Avoa	Coa túa axuda e estando libre poderemos axudar ás animas que están aquí atrapadas... e vingarnos daqueles que nos fixeron mal.	Con tu ayuda, y una vez libre, podremos ayudar a las ánimas que están aquí atrapadas... y vengarnos de quienes nos hicieron daño.	With your help, and once I'm free, we can help the souls trapped here... and take revenge on those who wronged us.	Avec ton aide, et une fois libre, nous pourrons aider les âmes prisonnières ici... et nous venger de ceux qui nous ont fait du mal.
+grandma_02_004	Avoa	Estás lista?	¿Estás lista?	Are you ready?	Tu es prête ?
+repeat_11_001	Avoa	Que viñeches facer a esta aldea maldita?	¿Qué has venido a hacer a esta aldea maldita?	What brings you to this cursed village?	Qu'es-tu venue faire dans ce village maudit ?
+locked_01_001	Fregues_07	Preciso unha chave.	Necesito una llave.	I need a key.	Il me faut une clé.
+random_04_001	Fregues_07	Teño os osos destrozados de tanto subir e baixar os andares do pazo...	Tengo los huesos destrozados de tanto subir y bajar los pisos del pazo...	My bones are wrecked from all this going up and down the manor's floors...	J'ai les os en miettes à force de monter et descendre les étages du manoir...
+random_05_001	Fregues_07	Que sería daquel arquitecto xaponés? Hidetaka? Botárano do pazo porque pasaba o tempo facendo falsos muros.	¿Qué habrá sido de aquel arquitecto japonés? ¿Hidetaka? Lo echaron del pazo porque se pasaba el tiempo haciendo paredes falsas.	Whatever happened to that Japanese architect? Hidetaka? They threw him out of the manor because he spent all his time building fake walls.	Qu'est devenu cet architecte japonais ? Hidetaka ? On l'a chassé du manoir parce qu'il passait son temps à construire de faux murs.
+random_06_001	Fregues_07	O que fixo aquí ese padre non tivo nome...	Lo que hizo aquí ese cura no tiene nombre...	What that priest did here was beyond words...	Ce que ce curé a fait ici n'a pas de nom...
+random_07_001	Fregues_07	Lembro a igrexa vella, pero non lembro que fixeran con ela...	Recuerdo la iglesia vieja, pero no recuerdo qué hicieron con ella...	I remember the old church, but I can't remember what they did with it...	Je me souviens de la vieille église, mais pas de ce qu'ils en ont fait...
+random_08_001	Fregues_07	Había tempo que ninguén viña saudarme. Desde que o padre marchara ao bosque do sur.	Hacía tiempo que nadie venía a saludarme. Desde que el cura se marchó al bosque del sur.	Nobody had come to greet me in ages. Not since the priest left for the southern forest.	Ça faisait longtemps que personne n'était venu me saluer. Depuis que le curé est parti pour la forêt du sud.
+random_09_001	Fregues_07	A Opinión de Merlo. Desaparición misteriosa de moita poboación da aldea. A Igrexa bota as culpas a Elvira, bruxa e curandeira local.	La Opinión de Merlo. Misteriosa desaparición de gran parte de la población de la aldea. La Iglesia culpa a Elvira, bruja y curandera local.	The Merlo Opinion. Much of the village's population mysteriously vanishes. The Church blames Elvira, local witch and healer.	L'Opinion de Merlo. Disparition mystérieuse d'une grande partie des habitants du village. L'Église accuse Elvira, sorcière et guérisseuse locale.
+random_10_001	Fregues_07	Disque antes había unha mansión camiño do bosque...	Dicen que antes había una mansión camino del bosque...	They say there used to be a mansion on the way to the forest...	On dit qu'autrefois, il y avait une demeure sur le chemin de la forêt...
