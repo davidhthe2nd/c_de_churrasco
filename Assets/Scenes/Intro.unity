@@ -1635,9 +1635,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Pel de
+  m_text: 'Return
 
-    Cordeiro'
+    to Merlo'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c9366f371e05e8449b48b330782c4245, type: 2}
   m_sharedMaterial: {fileID: 1153837249830481754, guid: c9366f371e05e8449b48b330782c4245, type: 2}
@@ -2093,7 +2093,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 45.9, y: 13.9}
+  m_AnchoredPosition: {x: 44.4, y: 13.9}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1660057539 &9223372036854775807

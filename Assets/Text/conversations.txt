@@ -1,10 +1,10 @@
 id	speaker	gl	es	en
 intro_01_001	Narrador	Este documento é testemuña de feitos dun tempo pasado.		
 intro_01_002	Narrador	Hai moitos anos, houbo nunha vila da Galiza unhas mulleres chamadas Elvira e Catarina.		
-intro_01_003	Narrador	Nada en extrañas circunstancias, a vida de Catarina estivo rodeada de misterio.		
+intro_01_003	Narrador	Nada entre forzas extrañas, a vida de Catarina estivo rodeada de misterio.		
 intro_01_004	Narrador	A súa avoa practicara artes escuras e tivo problemas coas autoridades relixiosas.		
 intro_01_005	Narrador	Catarina aprendeu moito da avoa, pero sempre soubo que había cousas agochadas nos ollos da vella.		
-intro_01_006	Narrador	Igual ca ti, ela tamén tentou descubrir os segredos da súa avoa...		
+intro_01_006	Narrador	Igual ca ti agora, ela tamén tentou descubrir os segredos do seu sangue...		
 scene_01_001	Fregues_02	Pobre Elvira, canto sufriu. Pero como quería a Catarina.		
 scene_01_002	Fregues_02	Tanto como quería a Satanás.		
 repeat_01_001	Fregues_02	Non sigas o seu camiño...		
